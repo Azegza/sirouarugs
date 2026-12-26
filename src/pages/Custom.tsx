@@ -12,11 +12,10 @@ export default function Custom() {
   const [width, setWidth] = useState('150');
   const [length, setLength] = useState('200');
   const [colours, setColours] = useState('');
-  // Other pages can link here with a style or a colour, e.g. /custom?colours=Red#kilim
+  // A rug page can link here with its style, e.g. /custom#kilim
   useEffect(() => {
     const wanted = window.location.hash.slice(1) as Style;
     if (STYLES.includes(wanted)) setStyle(wanted);
-    setColours(new URLSearchParams(window.location.search).get('colours')?.slice(0, 200) ?? '');
   }, []);
 
   const area = (Number(width) * Number(length)) / 10_000;
