@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { useSite } from '../site';
 import { STYLE_NAMES } from '../i18n';
+import Hero from '../components/Hero';
 import RugCard from '../components/RugCard';
 import ArticleCard from '../components/ArticleCard';
 import type { Article, Rug } from '../types';
@@ -19,20 +20,7 @@ export default function Home({ rugs, articles }: { rugs: Rug[]; articles: Articl
   const [tab, setTab] = useState<'styles' | 'symbols' | 'making'>('styles');
   return (
     <>
-      <section className="relative overflow-hidden border-b border-line bg-sand">
-        <div className="wrap grid items-center gap-10 py-12 lg:grid-cols-2 lg:py-24">
-          <div className="space-y-6 lg:pr-10">
-            <p className="inline-block rounded-full bg-garance/10 px-4 py-1.5 text-sm font-semibold text-garance">{t.home.kicker}</p>
-            <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-balance sm:text-5xl">{t.home.title}</h1>
-            <p className="max-w-xl text-lg leading-relaxed text-body">{t.home.intro}</p>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <a className="btn" href={url('/rugs')}>{t.home.seeRugs}</a>
-              <a className="btn-quiet" href={url('/custom')}>{t.home.ownSize}</a>
-            </div>
-          </div>
-          <img src="/images/hero-weaving.webp" alt="" className="aspect-[4/3] w-full rounded-2xl object-cover shadow-xl lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:h-full lg:w-1/2 lg:rounded-l-[40px] lg:rounded-r-none" />
-        </div>
-      </section>
+      <Hero />
 
       <section className="wrap py-14 sm:py-20">
         <h2 className="page-title">{t.home.latest}</h2>
