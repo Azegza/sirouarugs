@@ -1,14 +1,45 @@
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource-variable/playfair-display/index.css";
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display Variable", Georgia, "Times New Roman", serif;
 
   --color-garance: #9C3A25;
+  --color-garance-dark: #832E1D;
   --color-safran: #D97706;
   --color-indigo-berber: #1E3A4B;
-  --color-siroua-charcoal: #1F1C18;
+  --color-charcoal: #1F1C18;
+  --color-body: #5C564E;
+  --color-muted: #736B60;
   --color-ecru-wool: #FAF6F0;
-  --color-grenade-green: #5F6F52;
+  --color-cream: #FAF9F5;
+  --color-sand: #EDE7DF;
+  --color-line: #E1DCD4;
+}
+
+@layer base {
+  :focus-visible { outline: 2px solid var(--color-garance); outline-offset: 2px; }
+  a, button, select, summary { cursor: pointer; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-garance px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-garance-dark disabled:opacity-60;
+  }
+  .btn-quiet {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#C6BEB5] bg-cream px-6 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-[#F2EFE9];
+  }
+  .btn-whatsapp {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#0B7A4B] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#075E3A];
+  }
+  .field {
+    @apply block min-h-11 w-full rounded-lg border border-[#CFC7BC] bg-white px-3 py-2.5 text-base text-charcoal placeholder:text-muted;
+  }
+  .label { @apply mb-1.5 block text-sm font-medium text-charcoal; }
+  .card { @apply rounded-2xl border border-line bg-white; }
+  .wrap { @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .page-title { @apply font-serif text-3xl font-semibold tracking-tight text-charcoal text-balance sm:text-4xl; }
+  .link { @apply font-semibold text-garance underline underline-offset-4 hover:text-garance-dark; }
 }
