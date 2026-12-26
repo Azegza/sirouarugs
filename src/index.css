@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-garance: #9C3A25;
+  --color-safran: #D97706;
+  --color-indigo-berber: #1E3A4B;
+  --color-siroua-charcoal: #1F1C18;
+  --color-ecru-wool: #FAF6F0;
+  --color-grenade-green: #5F6F52;
+}

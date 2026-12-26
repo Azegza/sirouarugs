@@ -1,0 +1,6 @@
+{
+  "name": "Siroua Rugs - Tapis Berbères du Siroua",
+  "description": "Place de marché éthique de tapis berbères authentiques du Sud-Est marocain (Taznakht, Zanafi, Kilim) en achat direct auprès des coopératives de tisseuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
